@@ -1,4 +1,3 @@
-```markdown
 # 📖 Vocabulary Lesson Specification (10–15 min)
 
 > **Milestone 2 · Course Roadmap & Lessons Architecture**  
@@ -193,4 +192,3 @@ export type VocabularyLessonBrief = z.infer<typeof VocabularyLessonBriefSchema>;
   * `(m)`: Blue badge (`var(--color-gender-masculine)`)
   * `(f)`: Coral/Pink badge (`var(--color-gender-feminine)`)
   * `(n)`: Amber badge (`var(--color-gender-neuter)`)
-```
